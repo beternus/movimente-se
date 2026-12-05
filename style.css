@@ -1,0 +1,419 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8f4;
+    color: #303a32;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* CABEÇALHO */
+
+.header {
+    background: #244b38;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a7d6ad;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #a7d6ad;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* DESTAQUE PRINCIPAL */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 50, 35, 0.88),
+            rgba(20, 50, 35, 0.25)
+        ),
+        url("https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=1800")
+        center/cover no-repeat;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #c8e2cb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background: #71977c;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #52765d;
+    transform: translateY(-3px);
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 85px 10%;
+}
+
+h2 {
+    color: #244b38;
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 15px 0 25px;
+}
+
+h3 {
+    color: #244b38;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: #71977c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* INTRODUÇÃO */
+
+.introducao {
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.introducao p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CARDS */
+
+.conteudo {
+    background: #edf2eb;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.card {
+    background: white;
+    padding: 27px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card p {
+    color: #68736b;
+    font-size: 15px;
+}
+
+.icone {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* IMAGENS E TEXTOS */
+
+.secao-detalhe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.secao-detalhe img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.secao-detalhe li {
+    margin: 10px 0 10px 20px;
+}
+
+.secao-detalhe .texto p {
+    margin: 15px 0;
+}
+
+.invertida {
+    background: #edf2eb;
+}
+
+/* BEM-ESTAR */
+
+.bem-estar {
+    background: #e4eee5;
+    text-align: center;
+}
+
+.bem-estar > p {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* COMPARAÇÃO */
+
+.comparacao {
+    text-align: center;
+    background: #f8faf7;
+}
+
+.comparacao .cards {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.card-imagem {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.observacao {
+    max-width: 750px;
+    margin: 30px auto 0;
+    color: #68736b;
+}
+
+/* DICAS */
+
+.lista-dicas {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.lista-dicas p {
+    padding: 18px;
+    border-bottom: 1px solid #dce5dc;
+    font-size: 17px;
+}
+
+/* MITOS E VERDADES */
+
+.mitos {
+    background: #eaf0e9;
+}
+
+details {
+    background: white;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #244b38;
+}
+
+details p {
+    margin-top: 12px;
+    color: #68736b;
+}
+
+/* FRASE FINAL */
+
+.frase-final {
+    background: #244b38;
+    color: white;
+    text-align: center;
+}
+
+.frase-final h2 {
+    color: white;
+}
+
+.frase-final p {
+    margin-bottom: 25px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #172f24;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    color: white;
+    font-size: 25px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+.copyright {
+    color: #b8c7bc;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .secao-detalhe {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-detalhe img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 18px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 15px 0;
+    }
+
+    .menu.ativo {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .cards,
+    .comparacao .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-detalhe img {
+        height: 270px;
+    }
+
+}
