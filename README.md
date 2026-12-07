@@ -42,7 +42,7 @@ físicas e promover hábitos mais saudáveis.
 
 ## 🖥️ Visualização do projeto
 
-https://beternus.github.io/movimente-se-app/?utm_source=chatgpt.com
+https://beternus.github.io/movimente-se-app/
 
 <img width="1562" height="762" alt="01" src="https://github.com/user-attachments/assets/564447b5-bffb-4faa-8142-3ebce0a80918" />
 <img width="1539" height="759" alt="02" src="https://github.com/user-attachments/assets/9749d83b-3263-41af-a421-7ed85e6bff28" />
